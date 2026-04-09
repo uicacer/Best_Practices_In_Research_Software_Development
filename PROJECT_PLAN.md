@@ -25,3 +25,6 @@ Does gene X expression correlate with disease severity?
 - [ ] Reproducible results (fixed random seed)
 - [ ] Publication-ready figures
 - [ ] Statistical significance determined
+
+## Change log
+4.09.26 Update timeline
